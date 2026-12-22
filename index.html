@@ -1,0 +1,409 @@
+<!doctype html>
+<!--
+  ICPC OTU Community — الموقع الرسمي
+  ملف واحد لكل حاجة: التصميم في assets/css/style.css والحركة في assets/js/main.js
+  مفيش أي مكتبة خارجية ولا CDN، عشان الموقع يفتح على أي نت وأي استضافة.
+
+  عايز تعدّل نص؟ النص العربي مكتوب مباشرة، والترجمة الإنجليزية جنبه في data-en.
+  صور التيم في assets/img/team/ ولوجو GDG في assets/img/partner-gdg.png — كلهم محطوطين.
+  فاضل بس الأماكن المكتوب عليها "SLOT" في الملف (المواعيد، تواريخ الكونتستات، لينك الصفحة، صورة المشاركة).
+-->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICPC OTU Community | مجتمع البرمجة التنافسية — جامعة أكتوبر التكنولوجية</title>
+<meta name="description" content="مجتمع البرمجة التنافسية في جامعة أكتوبر التكنولوجية. مسار Level 0 مجاني في لغة C++، ومحاضرات مباشرة على يوتيوب، وشيتات مسائل وكونتست أسبوعي على VJudge، وشهادة تُمنح وفق الدرجات.">
+<meta name="theme-color" content="#060a1a">
+<meta name="color-scheme" content="dark">
+
+<!-- مشاركة اللينك على واتساب/فيسبوك/تويتر -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ICPC OTU Community">
+<meta property="og:title" content="ICPC OTU Community — من أول سطر كود لأول Accepted">
+<meta property="og:description" content="مساري Level 0 في C++: محاضرات لايف، شيتات مسائل، وكونتست أسبوعي. مجاني بالكامل.">
+<meta property="og:image" content="assets/img/og.png">
+<!-- SLOT 6: بعد الرفع، بدّل المسار ده بالرابط الكامل: https://اسم-حسابك.github.io/اسم-الريبو/assets/img/og.png -->
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ICPC OTU Community — من أول سطر كود لأول Accepted">
+<meta name="twitter:description" content="مسار Level 0 مجاني في C++، محاضرات لايف، شيتات وكونتست أسبوعي على VJudge.">
+<meta name="twitter:image" content="assets/img/og.png">
+
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/cairo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- شريط تقدم القراءة -->
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+<!-- ============ الهيدر ============ -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="ICPC OTU Community">
+      <img class="brand-logo" src="assets/img/logo-full.png" width="66" height="64" alt="ICPC OTU Community" fetchpriority="high">
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="التنقل">
+      <a href="#level0" data-en="Level 0">Level 0</a>
+      <a href="#join" data-en="Join">الانضمام</a>
+      <a href="#team" data-en="Team">الفريق</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="lang-btn" id="langBtn" type="button" aria-label="Switch to English">EN</button>
+      <a class="btn btn-primary btn-sm" href="#join" data-en="Join us">انضم إلينا</a>
+      <button class="burger" id="burger" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ 1. الهيرو ============ -->
+<section class="hero" id="top">
+  
+  <div class="hero-bg" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="grid-dots"></div>
+  </div>
+
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow reveal">
+        <span class="dot"></span>
+        <span data-en="Season 2 · 2026 / 2027"> 2026 / 2027</span>
+      </p>
+
+      <h1 class="reveal" style="--d:.05s">
+        <span data-en="From your first line">من أول سطر كود</span><br>
+        <span data-en="to your first">لأول</span> <span class="grad" data-en="Accepted">Accepted</span>
+      </h1>
+
+  
+      <div class="hero-cta reveal" style="--d:.18s">
+        <a class="btn btn-primary" href="#join">
+          <span data-en="Start here">ابدأ من هنا</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="https://chat.whatsapp.com/HKeCsdDFhfe5zA6OaK1Dtx" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.7-1.1-.6-.6-1-1.3-1.1-1.5-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5 0-.2 0-.3-.1-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.7 4.2 3.7 1.5.6 2.1.7 2.9.6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2 0-.1-.1-.1-.2-.2Z"/></svg>
+          <span data-en="Join the WhatsApp group">انضم إلى مجموعة واتساب</span>
+        </a>
+      </div>
+
+     
+    </div>
+
+    <!-- كارت الكود + البالونات -->
+    <div class="hero-art reveal" style="--d:.15s" aria-hidden="true">
+      <img class="balloon-cluster" src="assets/img/logo-balloons.png" alt="" width="220" height="134" aria-hidden="true">
+
+      <div class="code-card">
+        <div class="code-head">
+          <span class="dots"><i></i><i></i><i></i></span>
+          <span class="code-file">A+B.cpp</span>
+        </div>
+        <pre class="code"><code><span class="ln"><span class="c-kw">#include</span> <span class="c-str">&lt;bits/stdc++.h&gt;</span></span>
+<span class="ln"><span class="c-kw">using</span> <span class="c-kw">namespace</span> std;</span>
+<span class="ln"> </span>
+<span class="ln"><span class="c-kw">int</span> <span class="c-fn">main</span>() {</span>
+<span class="ln">    <span class="c-kw">int</span> a, b;</span>
+<span class="ln">    cin &gt;&gt; a &gt;&gt; b;</span>
+<span class="ln">    cout &lt;&lt; a + b;</span>
+<span class="ln">    <span class="c-kw">return</span> <span class="c-num">0</span>;</span>
+<span class="ln">}</span></code></pre>
+        <div class="code-foot">
+          <span class="verdict"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Accepted</span>
+          <span class="meta">Problem A · 800</span>
+        </div>
+        <span class="confetti" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- شريط مواضيع متحرك -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Variables</span><span>·</span><span>Loops</span><span>·</span><span>Functions</span><span>·</span><span>Recursion</span><span>·</span><span>Arrays</span><span>·</span><span>Strings</span><span>·</span><span>STL</span><span>·</span><span>Complexity</span><span>·</span>
+      <span>Variables</span><span>·</span><span>Loops</span><span>·</span><span>Functions</span><span>·</span><span>Recursion</span><span>·</span><span>Arrays</span><span>·</span><span>Strings</span><span>·</span><span>STL</span><span>·</span><span>Complexity</span><span>·</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ 3. Level 0 على القناة ============ -->
+<section class="section section-alt" id="level0">
+  <div class="container">
+    <div class="lvl-wrap">
+      <div class="lvl-copy reveal">
+        <p class="sec-eyebrow" data-en="Level 0 · Season 2026 / 2027">Level 0 · الموسم 2026 / 2027</p>
+        <h2>
+          <span data-en="The whole level is">المستوى </span>
+          <span class="grad" data-en="on the channel">على القناة</span>
+        </h2>
+        <p class="sec-lead" data-en="Every Level 0 session is recorded and published on the community's YouTube channel, and the whole season's material, session slides and problem sheets, sits on Drive. Open it any time, from any device, and go at your own pace.">
+          تُسجَّل كل محاضرة في Level 0 وتُرفَع على قناة المجتمع على يوتيوب، وتتوفر مادة الموسم كاملًا (شرائح المحاضرات والشيتات) على Drive. يمكنك فتحها في أي وقت ومن أي جهاز، والاستمرار بالوتيرة التي تناسبك.
+        </p>
+
+
+        <div class="lvl-cta">
+          <a class="btn btn-primary" href="https://www.youtube.com/@icpc_otu" target="_blank" rel="noopener">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2s-.2-1.4-.8-2c-.7-.8-1.6-.8-2-.9C16.2 4 12 4 12 4s-4.2 0-6.8.3c-.4 0-1.3 0-2 .9-.6.6-.8 2-.8 2S2 8.8 2 10.5v1.6c0 1.6.2 3.3.2 3.3s.2 1.4.8 2c.7.8 1.7.8 2.1.9 1.5.1 6.9.2 6.9.2s4.2 0 6.8-.3c.4 0 1.3 0 2-.9.6-.6.8-2 .8-2s.2-1.6.2-3.3v-1.6c0-1.6-.2-3.2-.2-3.2ZM10 14.6V8.9l5.2 2.9-5.2 2.8Z"/></svg>
+            <span data-en="Watch on the channel">شاهد المحاضرات على القناة</span>
+          </a>
+          <a class="btn btn-ghost" href="https://drive.google.com/drive/folders/1Lr259LGiGE7xpyMt2UoJ3LJJM4CqI22N" target="_blank" rel="noopener">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.6 3h6.8l6.6 11.4h-6.8L8.6 3Zm-1 1.7 3.4 5.9-4.9 8.5L2 13.2 7.6 4.7ZM8 21l3.4-5.9h9.6L17.6 21H8Z"/></svg>
+            <span data-en="Level 0 material">ماتيريال Level 0</span>
+          </a>
+        </div>
+        <!-- SLOT 1: مواعيد المحاضرات (اليوم والساعة) — لو حبيت تعلنها، ضيفها هنا في سطر صغير. -->
+       
+      </div>
+
+      <aside class="lvl-media reveal" style="--d:.1s">
+        <div class="player">
+          <div class="player-glow" aria-hidden="true"></div>
+          <div class="player-top">
+            <span class="player-dot" aria-hidden="true"></span>
+            <span class="player-dot" aria-hidden="true"></span>
+            <span class="player-dot" aria-hidden="true"></span>
+            <span class="player-label" data-en="ICPC OTU · YouTube">ICPC OTU · يوتيوب</span>
+          </div>
+          <div class="player-body">
+            <img src="assets/img/logo-full.png" width="132" height="127" alt="ICPC OTU Community" loading="lazy" decoding="async">
+            <a class="play-btn" href="https://www.youtube.com/@icpc_otu" target="_blank" rel="noopener" aria-label="YouTube channel">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
+            </a>
+          </div>
+          <div class="player-foot">
+            <span data-en="Season 2026 / 2027">الموسم 2026 / 2027</span>
+          </div>
+        </div>
+
+        
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. انضم ============ -->
+<section class="section" id="join">
+  <div class="container">
+    <header class="sec-head reveal">
+      <p class="sec-eyebrow" data-en="How to join">كيف تنضم</p>
+      
+    </header>
+
+    <div class="join-steps">
+      <article class="jstep reveal" style="--d:.02s">
+        <span class="jstep-num">01</span>
+        <div class="jstep-ic ic-wa" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.89-9.88 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.41"/></svg>
+        </div>
+        <h3 data-en="Join the WhatsApp group">انضم إلى مجموعة واتساب</h3>
+        
+      </article>
+
+      <article class="jstep reveal" style="--d:.08s">
+        <span class="jstep-num">02</span>
+        <div class="jstep-ic ic-fb" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1Z"/></svg>
+        </div>
+        <h3 data-en="Follow the page">تابع الصفحة</h3>
+        
+      </article>
+
+      <article class="jstep reveal" style="--d:.14s">
+        <span class="jstep-num">03</span>
+        <div class="jstep-ic ic-yt" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2s-.2-1.4-.8-2c-.7-.8-1.6-.8-2-.9C16.2 4 12 4 12 4s-4.2 0-6.8.3c-.4 0-1.3 0-2 .9-.6.6-.8 2-.8 2S2 8.8 2 10.5v1.6c0 1.6.2 3.3.2 3.3s.2 1.4.8 2c.7.8 1.7.8 2.1.9 1.5.1 6.9.2 6.9.2s4.2 0 6.8-.3c.4 0 1.3 0 2-.9.6-.6.8-2 .8-2s.2-1.6.2-3.3v-1.6c0-1.6-.2-3.2-.2-3.2ZM10 14.6V8.9l5.2 2.9-5.2 2.8Z"/></svg>
+        </div>
+        <h3 data-en="Subscribe to the channel">اشترك في القناة</h3>
+      
+      </article>
+    </div>
+
+    <div class="channels-wrap reveal">
+      <div class="channels-head">
+       
+      </div>
+      <div class="channels">
+        <a class="ch-card ch-wa" href="https://chat.whatsapp.com/HKeCsdDFhfe5zA6OaK1Dtx" target="_blank" rel="noopener">
+          <span class="ch-glow" aria-hidden="true"></span>
+          <span class="ch-ic" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.89-9.88 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.41"/></svg>
+          </span>
+          <span class="ch-body">
+            <strong data-en="WhatsApp group">مجموعة واتساب</strong>
+          </span>
+          <span class="ch-go" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+
+        <!-- SLOT 5: ده لينك مشاركة. لو عندك لينك الصفحة النضيف (facebook.com/اسم-الصفحة) بدّله هنا. -->
+        <a class="ch-card ch-fb" href="https://www.facebook.com/share/1MVzyRLqzG/" target="_blank" rel="noopener">
+          <span class="ch-glow" aria-hidden="true"></span>
+          <span class="ch-ic" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1Z"/></svg>
+          </span>
+          <span class="ch-body">
+            <strong data-en="Facebook page">صفحة فيسبوك</strong>
+          </span>
+          <span class="ch-go" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+
+        <a class="ch-card ch-yt" href="https://www.youtube.com/@icpc_otu" target="_blank" rel="noopener">
+          <span class="ch-glow" aria-hidden="true"></span>
+          <span class="ch-ic" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2s-.2-1.4-.8-2c-.7-.8-1.6-.8-2-.9C16.2 4 12 4 12 4s-4.2 0-6.8.3c-.4 0-1.3 0-2 .9-.6.6-.8 2-.8 2S2 8.8 2 10.5v1.6c0 1.6.2 3.3.2 3.3s.2 1.4.8 2c.7.8 1.7.8 2.1.9 1.5.1 6.9.2 6.9.2s4.2 0 6.8-.3c.4 0 1.3 0 2-.9.6-.6.8-2 .8-2s.2-1.6.2-3.3v-1.6c0-1.6-.2-3.2-.2-3.2ZM10 14.6V8.9l5.2 2.9-5.2 2.8Z"/></svg>
+          </span>
+          <span class="ch-body">
+            <strong data-en="YouTube channel">قناة يوتيوب</strong>
+          </span>
+          <span class="ch-go" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. الشراكة ============ -->
+<section class="section section-alt" id="partners">
+  <div class="container">
+    <div class="partners reveal">
+      <div class="partners-head">
+        <p class="sec-eyebrow" data-en="Partnership">الشراكة</p>
+        <h2><span data-en="A Level 0 partnership">شراكة Level 0</span> <span class="grad" data-en="with GDG Suez">مع GDG Suez</span></h2>
+        <p data-en="The Level 0 track is delivered in partnership with GDG Suez.">
+          يُقدَّم مسار Level 0 بالتعاون مع GDG Suez.
+        </p>
+      
+      </div>
+
+      <div class="partners-marks">
+        <div class="mark mark-icpc">
+          <img src="assets/img/logo-full.png" width="118" height="113" alt="ICPC OTU Community" loading="lazy" decoding="async">
+        </div>
+        <span class="mark-x" aria-hidden="true">×</span>
+        <div class="mark mark-gdg">
+          <img class="gdg-lockup" src="assets/img/partner-gdg.png" width="190" height="150" alt="Google Developer Groups, On Campus Suez University" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ 7. التيم ============ -->
+<section class="section section-alt" id="team">
+  <div class="container">
+    <!-- صور التيم: assets/img/team/01-hossam … 09-basmala (340×340). لتغيير صورة، استبدل الملف بنفس الاسم. -->
+    <header class="sec-head reveal">
+      <p class="sec-eyebrow" data-en="The team">الفريق</p>
+      <h2><span data-en="The people running">الفريق الذي يدير</span> <span class="grad" data-en="this season">هذا الموسم</span></h2>
+    
+    </header>
+
+    <div class="team-grid">
+      <article class="member member-lead reveal">
+        <div class="tm-photo av-1"><img src="assets/img/team/WhatsApp Image 2026-12-22 at 10.13.29 PM.jpg" width="360" height="360" alt="Hossam Mahmoud" loading="lazy" decoding="async"></div>
+        <h3>Hossam Mahmoud</h3>
+        <p class="member-role">Community Leader &amp; Instructor</p>
+      </article>
+
+      <article class="member reveal" style="--d:.04s">
+        <div class="tm-photo av-2"><img src="assets/img/team/02-ahmed.jpg" width="360" height="360" alt="Ahmed Sameh" loading="lazy" decoding="async"></div>
+        <h3>Ahmed Sameh</h3>
+        <p class="member-role">Organizer &amp; Instructor</p>
+      </article>
+
+      <article class="member reveal" style="--d:.08s">
+        <div class="tm-photo av-3"><img src="assets/img/team/03-adam.jpg" width="360" height="360" alt="Adam Mohamed" loading="lazy" decoding="async"></div>
+        <h3>Adam Mohamed</h3>
+        <p class="member-role">Organizer &amp; Instructor</p>
+      </article>
+
+      <article class="member reveal" style="--d:.12s">
+        <div class="tm-photo av-4"><img src="assets/img/team/04-dina.jpg" width="360" height="360" alt="Dina Atef" loading="lazy" decoding="async"></div>
+        <h3>Dina Atef</h3>
+        <p class="member-role">ICPC Coach &amp; Instructor</p>
+      </article>
+
+      <article class="member reveal" style="--d:.16s">
+        <div class="tm-photo av-5"><img src="assets/img/team/05-sandy.jpg" width="360" height="360" alt="Sandy Zekry" loading="lazy" decoding="async"></div>
+        <h3>Sandy Zekry</h3>
+        <p class="member-role">ICPC Coach &amp; Instructor</p>
+      </article>
+
+      <article class="member reveal" style="--d:.2s">
+        <div class="tm-photo av-6"><img src="assets/img/team/06-nada.jpg" width="360" height="360" alt="Nada Nasser" loading="lazy" decoding="async"></div>
+        <h3>Nada Nasser</h3>
+        <p class="member-role">Events &amp; Media Coordinator</p>
+      </article>
+
+      <article class="member reveal" style="--d:.24s">
+        <div class="tm-photo av-7"><img src="assets/img/team/07-reem.jpg" width="360" height="360" alt="Reem Mohamed" loading="lazy" decoding="async"></div>
+        <h3>Reem Mohamed</h3>
+        <p class="member-role">Design &amp; Media Coordinator</p>
+      </article>
+
+      <article class="member reveal" style="--d:.28s">
+        <div class="tm-photo av-8"><img src="assets/img/team/08-shahd.jpg" width="360" height="360" alt="Shahd Ahmed" loading="lazy" decoding="async"></div>
+        <h3>Shahd Ahmed</h3>
+        <p class="member-role">Organizer &amp; Technical Assistant</p>
+      </article>
+
+      <article class="member reveal" style="--d:.32s">
+        <div class="tm-photo av-9"><img src="assets/img/team/09-basmala.jpg" width="360" height="360" alt="Basmala Mohamed" loading="lazy" decoding="async"></div>
+        <h3>Basmala Mohamed</h3>
+        <p class="member-role">Organizer &amp; Technical Assistant</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ============ الفوتر ============ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img class="footer-logo" src="assets/img/logo-full.png" width="60" height="58" alt="" loading="lazy" decoding="async">
+      <div>
+        <strong>ICPC OTU Community</strong>
+        <p data-en="Competitive programming community · October Technological University">مجتمع البرمجة التنافسية · جامعة أكتوبر التكنولوجية</p>
+      </div>
+    </div>
+
+    <nav class="footer-links" aria-label="روابط">
+      <a href="#level0" data-en="Level 0">Level 0</a>
+      <a href="#join" data-en="Join">الانضمام</a>
+      <a href="#team" data-en="Team">الفريق</a>
+    </nav>
+
+    <div class="footer-meta">
+      <span>© 2026 ICPC OTU Community</span>
+      <span data-en="Season 2026 / 2027">الموسم 2026 / 2027</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
